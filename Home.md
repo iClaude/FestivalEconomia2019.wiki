@@ -1,4 +1,4 @@
-Welcome to the Wiki page of the FestivalEconomia2019 project! In this Wiki I will write about the development state of the app, how the different features are implemented and work, technical stuff and random toughts.
+Welcome to the Wiki page of the FestivalEconomia2019 project! In this Wiki I will write about the development state of the app, how the different features are implemented and work, technical stuff and random thoughts.
 
 This is an Android app dedicated to the "**Festival dell'Economia 2019**" (Economy Festival 2019) held every year in Trento (Italy), an important event attracting distinguished speakers from all over the world, including **Nobel prizes**, famous economists and important politicians.
 
