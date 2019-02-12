@@ -78,4 +78,4 @@ fun mapMarkers(mapView: MapView, event: Event<List<Location>>?) {
     <item name="android:fontFamily">@font/google_sans</item>
 </style>
 ```
-![](https://www.c2dh.uni.lu/sites/default/files/styles/full_width/public/field/image/capture.png?itok=REb8jh_H)
+![](https://user-images.githubusercontent.com/8618582/52652541-93e71580-2eee-11e9-955e-6155ee788076.png)
